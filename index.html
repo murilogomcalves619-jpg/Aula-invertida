@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doceria da vovó</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header>
+        <h1>Doceria da vovó </h1>
+    </header>
+
+    <main class="container">
+
+        <!-- Deploy -->
+        <section class="card">
+            <h2>Deploy</h2>
+            <p>Status da aplicação:</p>
+
+            <div class="status online" id="deployStatus">
+                Sistema Online
+            </div>
+
+            <button onclick="fazerDeploy()">
+                Fazer Novo Deploy
+            </button>
+
+            <div class="logs-box" id="deployLogs"></div>
+        </section>
+
+        <!-- Logs -->
+        <section class="card">
+            <h2>Logs</h2>
+
+            <button onclick="gerarLog()">
+                Gerar Log
+            </button>
+
+            <div class="logs-box" id="logsContainer"></div>
+        </section>
+
+        <!-- Observabilidade -->
+        <section class="card">
+            <h2>Observabilidade</h2>
+
+            <div class="metric">
+                <span>CPU</span>
+                <div class="bar">
+                    <div class="fill" id="cpuBar"></div>
+                </div>
+            </div>
+
+            <div class="metric">
+                <span>Memória</span>
+                <div class="bar">
+                    <div class="fill" id="memBar"></div>
+                </div>
+            </div>
+
+            <div class="metric">
+                <span>Rede</span>
+                <div class="bar">
+                    <div class="fill" id="netBar"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Healthcheck -->
+        <section class="card">
+            <h2>Healthcheck</h2>
+
+            <div class="health-grid">
+
+                <div class="health-item">
+                    <span>API</span>
+                    <div class="health ok"></div>
+                </div>
+
+                <div class="health-item">
+                    <span>Banco</span>
+                    <div class="health ok"></div>
+                </div>
+
+                <div class="health-item">
+                    <span>Servidor</span>
+                    <div class="health ok"></div>
+                </div>
+
+            </div>
+
+            <button onclick="verificarSaude()">
+                Verificar Sistema
+            </button>
+
+            <p id="healthMessage"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Doceria da vovó © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
